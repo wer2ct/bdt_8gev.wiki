@@ -7,4 +7,5 @@ Once those lines are customized, the script is ready to run!
 
 # Known bugs:
 * Error in the mean distance feature calculation for background events. Improper handling of energy adjustment for the z-component of momentum. Given mean distance feature is mostly impacted by x and y momenta, no appreciable change feature plot for Ecal PN. Holding off on retraining given the low-likelihood of any change in bottom-line BDT performance. 
+* Hcal Rec hits error. ldmx-sw error in the reconstruction of Hcal hits, some very low energy hits are generated outside of the detector geometry. Leads to secondary peaks in the positional features. Can be resolved by instituting an energy filter while looping through Hcal hits, but this solution has not been rigorously tested so could lead to other issues.
  
