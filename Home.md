@@ -6,4 +6,5 @@ Most of the script can be left unaltered, except for a section starting at line 
 Once those lines are customized, the script is ready to run!
 
 # Known bugs:
-* Error in the mean distance feature calculation for background events. Improper handling of energy adjustment for the z-component of momentum. Given mean distance feature is mostly impacted by x and y momenta, no appreciable change feature plot for Ecal PN. Holding off on retraining given the low-likelihood of any change in bottom-line BDT performance.  
+* Error in the mean distance feature calculation for background events. Improper handling of energy adjustment for the z-component of momentum. Given mean distance feature is mostly impacted by x and y momenta, no appreciable change feature plot for Ecal PN. Holding off on retraining given the low-likelihood of any change in bottom-line BDT performance. 
+ 
