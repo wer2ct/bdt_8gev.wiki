@@ -1,3 +1,5 @@
+# Current most up-to-date versions is v3, use the scripts and weights tagged v3!
+
 # How to use BDT Testing scripts:
 There are two different BDT testing scripts included in this repository. These scripts are used to test a background sample using a previously trained BDT, and other vetoes. The primary script (the one you should use), is `8gevTesting_v2_optimized.py`. This script passes new background samples through most of our cutflow: trigger -> energy requirement -> tracker veto -> Hcal BDT -> Ecal BDT. Histograms are filled with the number of events that pass each veto, allowing us to see the effectiveness of each step of our cutflow. Our cutflow can be deemed zero background for a given category of background if no events are found in the `passEveto` histogram. Additionally, if an event passes all the way through the cutflow passing the Ecal BDT veto, the event info will be dumped to the event display path for further analysis.
 
